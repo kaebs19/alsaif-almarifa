@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا — سيف IQ</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .contact-wrap { max-width: 820px; margin: 0 auto; padding: 4rem 1.5rem; }
+    .contact-intro { text-align: center; margin-bottom: 3rem; color: var(--text-muted); }
+    .contact-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem; margin-bottom: 3rem;
+    }
+    .ccard {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,200,30,.15);
+      border-radius: 16px; padding: 2rem 1.5rem;
+      text-align: center; transition: all .3s;
+      display: flex; flex-direction: column; align-items: center; gap: .7rem;
+    }
+    .ccard:hover {
+      border-color: rgba(255,200,30,.5);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(255,200,30,.12);
+    }
+    .ccard .ci { font-size: 2.8rem; }
+    .ccard h3 { color: var(--gold-light); font-size: 1.05rem; }
+    .ccard a, .ccard span {
+      font-size: .92rem; color: var(--text-muted);
+      word-break: break-all;
+    }
+    .ccard a:hover { color: var(--gold); }
+    .ccard .badge {
+      display: inline-block;
+      background: rgba(255,200,30,.12);
+      border: 1px solid rgba(255,200,30,.25);
+      border-radius: 50px; padding: .2rem .8rem;
+      font-size: .78rem; color: var(--gold);
+    }
+    .faq { margin-top: 1rem; }
+    .faq h2 { text-align: center; margin-bottom: 2rem; }
+    .faq-item {
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(255,200,30,.1);
+      border-radius: 12px; margin-bottom: 1rem;
+      overflow: hidden;
+    }
+    .faq-q {
+      padding: 1.2rem 1.5rem;
+      font-weight: 700; color: var(--text-light);
+      cursor: pointer; display: flex;
+      justify-content: space-between; align-items: center;
+      user-select: none;
+    }
+    .faq-q::after { content: '﹢'; color: var(--gold); font-size: 1.4rem; }
+    .faq-item.open .faq-q::after { content: '−'; }
+    .faq-a {
+      display: none; padding: 0 1.5rem 1.2rem;
+      color: var(--text-muted); font-size: .95rem;
+    }
+    .faq-item.open .faq-a { display: block; }
+    .response-time {
+      background: rgba(255,200,30,.08);
+      border: 1px solid rgba(255,200,30,.2);
+      border-radius: 12px; padding: 1.2rem 1.5rem;
+      display: flex; align-items: center; gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+    .response-time .ri { font-size: 1.8rem; }
+    .response-time p { margin: 0; font-size: .9rem; color: var(--text-muted); }
+    .response-time strong { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><span>⚔️</span> سيف IQ</div>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="privacy.html">الخصوصية</a>
+    <a href="terms.html">الشروط</a>
+    <a href="contact.html" class="active">تواصل معنا</a>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <h1>💬 تواصل معنا</h1>
+  <p>نحن هنا للمساعدة — تواصل معنا عبر أي من القنوات التالية</p>
+</div>
+
+<div class="contact-wrap">
+
+  <div class="response-time">
+    <span class="ri">⏱️</span>
+    <p><strong>وقت الاستجابة:</strong> نرد على جميع الرسائل خلال ٢٤–٤٨ ساعة في أيام العمل</p>
+  </div>
+
+  <div class="contact-cards">
+    <div class="ccard">
+      <span class="ci">✉️</span>
+      <h3>البريد الإلكتروني</h3>
+      <a href="mailto:kaebs19@gmail.com">kaebs19@gmail.com</a>
+      <span class="badge">للدعم والاستفسارات</span>
+    </div>
+    <div class="ccard">
+      <span class="ci">📷</span>
+      <h3>إنستغرام</h3>
+      <a href="https://www.instagram.com/hala.chat/" target="_blank">@hala.chat</a>
+      <span class="badge">أخبار وتحديثات</span>
+    </div>
+    <div class="ccard">
+      <span class="ci">𝕏</span>
+      <h3>تويتر / X</h3>
+      <a href="https://x.com/B_c_Arab" target="_blank">@B_c_Arab</a>
+      <span class="badge">تفاعل مباشر</span>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>الأسئلة الشائعة</h2>
+
+    <div class="faq-item open">
+      <div class="faq-q" onclick="toggle(this)">كيف أبدأ مباراة؟</div>
+      <div class="faq-a">
+        افتح التطبيق واختر أحد أوضاع اللعب من الشاشة الرئيسية. يمكنك البحث عن خصم
+        عشوائي أو تحدي صديق عبر رمز الدعوة. ستبدأ المباراة تلقائياً عند تطابق اللاعبين.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">ماذا يحدث إذا انقطع اتصالي أثناء المباراة؟</div>
+      <div class="faq-a">
+        ينتظرك النظام ١٥ ثانية عند انقطاع الاتصال. إذا عدت خلالها تستمر المباراة من حيث
+        توقفت. إذا لم تعد، يُعلَن فوز خصمك تلقائياً.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">كيف أحصل على الذهب؟</div>
+      <div class="faq-a">
+        تحصل على الذهب بالفوز في المباريات (١٠٠ ذهب للفائز)، ومشاهدة الإعلانات المكافأة
+        (+١٠٠ ذهب)، أو شرائه من متجر التطبيق. الذهب يُستخدم للرهان وشراء أدوات القوة.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">ما هو نظام الرهان؟</div>
+      <div class="faq-a">
+        كل لاعب يدفع ٥٠ ذهباً عند بدء المباراة. الفائز يأخذ ١٠٠ ذهب (الرهان الكامل)
+        إضافة إلى ١٢٠ نقطة XP. الخاسر يحتفظ بـ ٤٠ XP كتشجيع على المشاركة.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">كيف أسترد مشترياتي؟</div>
+      <div class="faq-a">
+        تتم جميع المشتريات عبر Apple App Store. لطلب استرداد، اذهب إلى
+        إعدادات iPhone ← Apple ID ← الشراء والاشتراكات، أو تواصل معنا عبر
+        البريد الإلكتروني وسنساعدك.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">كيف أبلّغ عن لاعب مخالف؟</div>
+      <div class="faq-a">
+        تواصل معنا عبر البريد الإلكتروني مع اسم اللاعب وتفاصيل المخالفة.
+        نأخذ بلاغات الغش بجدية تامة ونتحقق من كل حالة خلال ٤٨ ساعة.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">كيف أحذف حسابي؟</div>
+      <div class="faq-a">
+        أرسل لنا طلب الحذف على kaebs19@gmail.com مع عنوان البريد المرتبط بالحساب.
+        سنحذف جميع بياناتك خلال ٧ أيام عمل. ملاحظة: عملية الحذف لا يمكن التراجع عنها.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-logo">⚔️ سيف IQ</div>
+  <div class="footer-links">
+    <a href="index.html">الرئيسية</a>
+    <a href="privacy.html">سياسة الخصوصية</a>
+    <a href="terms.html">شروط الاستخدام</a>
+    <a href="contact.html">تواصل معنا</a>
+  </div>
+  <div class="social">
+    <a href="https://www.instagram.com/hala.chat/" target="_blank">📷</a>
+    <a href="https://x.com/B_c_Arab" target="_blank">𝕏</a>
+    <a href="mailto:kaebs19@gmail.com">✉️</a>
+  </div>
+  <p class="copy">© 2025 سيف IQ — جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+function toggle(el) {
+  el.parentElement.classList.toggle('open');
+}
+</script>
+
+</body>
+</html>

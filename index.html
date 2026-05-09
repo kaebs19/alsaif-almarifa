@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سيف IQ — لعبة المعرفة والمعارك</title>
+  <meta name="description" content="تحدَّ أصدقاءك في معارك معرفية ملحمية! أجب على الأسئلة، دمّر قلاع أعدائك، وكن الأقوى.">
+  <meta property="og:title" content="سيف IQ">
+  <meta property="og:description" content="لعبة معرفة وتحدٍّ بين اللاعبين — حارب بالعلم وامتلك القلعة">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .powerup-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem; margin-top: 2rem;
+    }
+    .pu {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,200,30,.12);
+      border-radius: 12px; padding: 1.2rem;
+      text-align: center;
+    }
+    .pu .pu-icon { font-size: 2rem; margin-bottom: .5rem; display: block; }
+    .pu .pu-name { font-size: .85rem; font-weight: 700; color: var(--gold-light); }
+    .pu p { font-size: .78rem; color: var(--text-muted); margin: .3rem 0 0; }
+    .stat-bar {
+      display: flex; align-items: center; justify-content: center;
+      gap: 3rem; flex-wrap: wrap; margin-top: 2rem;
+    }
+    .stat { text-align: center; }
+    .stat .val { font-size: 2.8rem; font-weight: 900; color: var(--gold); line-height: 1; }
+    .stat .lbl { font-size: .85rem; color: var(--text-muted); margin-top: .2rem; }
+  </style>
+</head>
+<body>
+
+<!-- ── Navbar ─────────────────────────────────────────────────── -->
+<header class="navbar">
+  <div class="logo"><span>⚔️</span> سيف IQ</div>
+  <nav>
+    <a href="index.html" class="active">الرئيسية</a>
+    <a href="privacy.html">الخصوصية</a>
+    <a href="terms.html">الشروط</a>
+    <a href="contact.html">تواصل معنا</a>
+  </nav>
+</header>
+
+<!-- ── Hero ────────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-icon">⚔️</div>
+  <h1>سيف IQ</h1>
+  <p class="subtitle">
+    حارب بالعلم وامتلك القلعة — لعبة معرفية ملحمية بين اللاعبين في الوقت الحقيقي
+  </p>
+  <div class="hero-btns">
+    <a href="#" class="btn btn-gold">
+      <span>🍎</span> حمّل على App Store
+    </a>
+    <a href="#features" class="btn btn-outline">اكتشف اللعبة</a>
+  </div>
+  <div class="badge-row">
+    <div class="app-badge"><span class="abi">🏰</span> حصار القلاع</div>
+    <div class="app-badge"><span class="abi">🧠</span> أسئلة معرفية</div>
+    <div class="app-badge"><span class="abi">⚡</span> وقت حقيقي</div>
+  </div>
+</section>
+
+<!-- ── Stats ────────────────────────────────────────────────────── -->
+<div class="stripe">
+  <div class="section">
+    <div class="stat-bar">
+      <div class="stat"><div class="val">5</div><div class="lbl">أوضاع لعب</div></div>
+      <div class="stat"><div class="val">8</div><div class="lbl">أدوات قوة</div></div>
+      <div class="stat"><div class="val">2</div><div class="lbl">مرحلة في كل معركة</div></div>
+      <div class="stat"><div class="val">∞</div><div class="lbl">أسئلة متجددة</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Features ─────────────────────────────────────────────────── -->
+<div id="features">
+  <div class="section">
+    <div class="section-title">
+      <h2>لماذا سيف IQ؟</h2>
+      <p>ليست مجرد لعبة أسئلة — هي معركة ذكاء حقيقية</p>
+      <div class="divider"></div>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="card-icon">🏰</span>
+        <h3>حصار القلاع</h3>
+        <p>أجب بسرعة ودقة لتطلق مدفعك وتدمّر قلعة خصمك — كل إجابة صحيحة ضربة مؤلمة</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">⚡</span>
+        <h3>معارك فورية</h3>
+        <p>تحدَّ أصدقاءك أو العب ضد خصم عشوائي في معارك 1 ضد 1 مباشرة وحماسية</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🎮</span>
+        <h3>5 أوضاع لعب</h3>
+        <p>عشوائي 1v1 ، خصم عشوائي بالجماعة، تحدي صديق، خاص 1v1، وأصدقاء جماعة</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">💰</span>
+        <h3>نظام الرهان</h3>
+        <p>راهن بذهبك في كل معركة — الفائز يأخذ كل شيء! ادّخر ذهبك أو اجرؤ وخاطر</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🛡️</span>
+        <h3>أدوات القوة</h3>
+        <p>درع، تجميد، تلميح، كشف الإجابة — استخدم أدواتك بذكاء في اللحظة المناسبة</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">📊</span>
+        <h3>إحصائيات تفصيلية</h3>
+        <p>دقة الإجابات، أسرع رد، أطول سلسلة صح — تابع تطورك في كل معركة</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ─────────────────────────────────────────────── -->
+<div class="stripe">
+  <div class="section">
+    <div class="section-title">
+      <h2>كيف تلعب؟</h2>
+      <p>بسيط في البداية، عميق في التحدي</p>
+      <div class="divider"></div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">١</div>
+        <h3>اختر معركتك</h3>
+        <p>ابحث عن خصم عشوائي أو تحدَّ صديقك مباشرة</p>
+      </div>
+      <div class="step">
+        <div class="step-num">٢</div>
+        <h3>مرحلة الجمع</h3>
+        <p>أجب على ٤ أسئلة لتجمع قوة لقلعتك — الأدق يبني أقوى حصن</p>
+      </div>
+      <div class="step">
+        <div class="step-num">٣</div>
+        <h3>مرحلة المعركة</h3>
+        <p>٦ أسئلة حاسمة — كل إجابة صحيحة تضرب قلعة خصمك وتنقص نقاط حياته</p>
+      </div>
+      <div class="step">
+        <div class="step-num">٤</div>
+        <h3>انتصر واجمع</h3>
+        <p>دمّر قلعة خصمك واجمع الذهب والـ XP — ارتقِ للقمة</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Power-ups ─────────────────────────────────────────────────── -->
+<div class="section">
+  <div class="section-title">
+    <h2>أدوات القوة</h2>
+    <p>٨ أدوات استراتيجية — استخدمها بذكاء وافوز بالمعركة</p>
+    <div class="divider"></div>
+  </div>
+  <div class="powerup-grid">
+    <div class="pu"><span class="pu-icon">🛡️</span><div class="pu-name">الدرع</div><p>يمتص ضربة واحدة من خصمك</p></div>
+    <div class="pu"><span class="pu-icon">❄️</span><div class="pu-name">تجميد</div><p>يجمّد خصمك ٥ ثوانٍ</p></div>
+    <div class="pu"><span class="pu-icon">💡</span><div class="pu-name">تلميح</div><p>يضيّق نطاق الإجابة</p></div>
+    <div class="pu"><span class="pu-icon">✂️</span><div class="pu-name">٥٠/٥٠</div><p>يحذف خيارين خاطئين</p></div>
+    <div class="pu"><span class="pu-icon">👁️</span><div class="pu-name">كشف</div><p>يكشف الإجابة الصحيحة</p></div>
+    <div class="pu"><span class="pu-icon">🐦</span><div class="pu-name">العصفور</div><p>يضيّق نطاق الرقم</p></div>
+    <div class="pu"><span class="pu-icon">💥</span><div class="pu-name">ضرر مضاعف</div><p>ضربتك التالية بقوة ضعف</p></div>
+    <div class="pu"><span class="pu-icon">⏭️</span><div class="pu-name">تخطي</div><p>يتخطى السؤال الصعب</p></div>
+  </div>
+</div>
+
+<!-- ── Download CTA ─────────────────────────────────────────────── -->
+<div class="stripe">
+  <div class="section" style="text-align:center">
+    <h2>جاهز للمعركة؟</h2>
+    <p style="color:var(--text-muted);max-width:480px;margin:.5rem auto 2rem">
+      حمّل سيف IQ الآن وابدأ رحلتك نحو قمة المتصدرين
+    </p>
+    <a href="#" class="btn btn-gold" style="font-size:1.1rem;padding:1rem 2.5rem">
+      <span>🍎</span> حمّل مجاناً على App Store
+    </a>
+  </div>
+</div>
+
+<!-- ── Footer ───────────────────────────────────────────────────── -->
+<footer>
+  <div class="footer-logo">⚔️ سيف IQ</div>
+  <div class="footer-links">
+    <a href="index.html">الرئيسية</a>
+    <a href="privacy.html">سياسة الخصوصية</a>
+    <a href="terms.html">شروط الاستخدام</a>
+    <a href="contact.html">تواصل معنا</a>
+  </div>
+  <div class="social">
+    <a href="https://www.instagram.com/hala.chat/" target="_blank" title="Instagram">📷</a>
+    <a href="https://x.com/B_c_Arab" target="_blank" title="X / Twitter">𝕏</a>
+    <a href="mailto:kaebs19@gmail.com" title="Email">✉️</a>
+  </div>
+  <p class="copy">© 2025 سيف IQ — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
